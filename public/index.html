@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>ModBridge Command</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar" aria-label="ModBridge sections">
+        <div class="brand">
+          <div class="brand-mark" aria-hidden="true">M</div>
+          <div>
+            <strong>ModBridge</strong>
+            <span>Devvit Command</span>
+          </div>
+        </div>
+        <nav class="nav-list">
+          <a class="nav-item active" href="#queue">Queue</a>
+          <a class="nav-item" href="#rules">Rules</a>
+          <a class="nav-item" href="#impact">Impact</a>
+          <a class="nav-item" href="#handoff">Handoff</a>
+        </nav>
+        <div class="sidebar-status">
+          <span class="status-dot"></span>
+          <span>Moderator approval required for every action</span>
+        </div>
+      </aside>
+
+      <main class="workspace">
+        <header class="topbar">
+          <div>
+            <p class="eyebrow">Devvit Web mod tool</p>
+            <h1>ModBridge Command Center</h1>
+          </div>
+          <div class="topbar-actions">
+            <button class="icon-button" id="refreshButton" type="button" aria-label="Refresh queue">Refresh</button>
+            <button class="primary-button" id="exportButton" type="button">Copy handoff</button>
+          </div>
+        </header>
+
+        <section class="kpi-strip" aria-label="Moderation queue summary">
+          <article class="kpi">
+            <span>Total items</span>
+            <strong id="metricTotal">0</strong>
+          </article>
+          <article class="kpi urgent">
+            <span>Urgent</span>
+            <strong id="metricUrgent">0</strong>
+          </article>
+          <article class="kpi">
+            <span>Avg confidence</span>
+            <strong id="metricConfidence">0%</strong>
+          </article>
+          <article class="kpi saved">
+            <span>Minutes saved</span>
+            <strong id="metricSaved">0</strong>
+          </article>
+        </section>
+
+        <section class="filter-row" aria-label="Queue filters">
+          <label>
+            Risk
+            <select id="riskFilter">
+              <option value="all">All risk levels</option>
+              <option value="urgent">Urgent only</option>
+              <option value="review">Review</option>
+              <option value="watch">Watch</option>
+            </select>
+          </label>
+          <label>
+            Search
+            <input id="searchInput" type="search" placeholder="Find subreddit, author, report, or rule">
+          </label>
+          <label>
+            Sort
+            <select id="sortMode">
+              <option value="score">Highest score</option>
+              <option value="age">Newest report</option>
+              <option value="confidence">Highest confidence</option>
+            </select>
+          </label>
+        </section>
+
+        <section class="content-grid" id="queue">
+          <section class="queue-panel" aria-label="Moderation queue">
+            <div class="panel-heading">
+              <div>
+                <p class="eyebrow">Live triage</p>
+                <h2>Priority queue</h2>
+              </div>
+              <span class="count-pill" id="visibleCount">0 shown</span>
+            </div>
+            <div class="queue-list" id="queueList"></div>
+          </section>
+
+          <section class="detail-panel" aria-label="Selected moderation item">
+            <div class="panel-heading">
+              <div>
+                <p class="eyebrow">Evidence packet</p>
+                <h2 id="detailTitle">Select an item</h2>
+              </div>
+              <span class="risk-pill" id="detailRisk">Ready</span>
+            </div>
+            <div class="detail-body" id="detailBody">
+              <p class="empty-state">Choose a queue item to inspect rule matches, suggested action text, and the audit checklist.</p>
+            </div>
+          </section>
+        </section>
+
+        <section class="lower-grid">
+          <section class="rules-panel" id="rules">
+            <div class="panel-heading">
+              <div>
+                <p class="eyebrow">Policy mapping</p>
+                <h2>Rule coverage</h2>
+              </div>
+            </div>
+            <div class="rule-grid" id="ruleGrid"></div>
+          </section>
+
+          <section class="impact-panel" id="impact">
+            <div class="panel-heading">
+              <div>
+                <p class="eyebrow">Moderator time</p>
+                <h2>Impact model</h2>
+              </div>
+            </div>
+            <div class="impact-bars">
+              <div>
+                <span>Manual review</span>
+                <div class="bar"><span id="manualBar"></span></div>
+                <strong id="manualMinutes">0 min</strong>
+              </div>
+              <div>
+                <span>With ModBridge</span>
+                <div class="bar accent"><span id="bridgeBar"></span></div>
+                <strong id="bridgeMinutes">0 min</strong>
+              </div>
+            </div>
+            <p class="impact-copy" id="impactCopy"></p>
+          </section>
+        </section>
+      </main>
+    </div>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <script src="app.js"></script>
+  </body>
+</html>

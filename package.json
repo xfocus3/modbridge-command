@@ -1,0 +1,24 @@
+{
+  "name": "modbridge-command",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Devvit Web moderation command center for triaging reported content, rule evidence, and safe mod actions.",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node src/local/server.js",
+    "test": "node tests/run_checks.js",
+    "devvit:playtest": "npx devvit playtest",
+    "devvit:upload": "npx devvit upload"
+  },
+  "devDependencies": {
+    "devvit": "latest"
+  },
+  "keywords": [
+    "devvit",
+    "reddit",
+    "moderation",
+    "mod-tools",
+    "hackathon"
+  ],
+  "license": "MIT"
+}

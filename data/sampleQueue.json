@@ -1,0 +1,54 @@
+[
+  {
+    "id": "q-1029",
+    "kind": "comment",
+    "subreddit": "r/plantclinic",
+    "author": "sprout_skeptic",
+    "title": "Reply in pest diagnosis thread",
+    "body": "This advice is trash and you are an idiot if you follow it. Stop brigading every plant post with affiliate links.",
+    "reports": ["civility", "spam accusation", "brigade"],
+    "ageMinutes": 18,
+    "authorRecentRemovals": 1,
+    "threadVelocity": 12,
+    "permalink": "https://www.reddit.com/r/plantclinic/comments/example/comment/q1029"
+  },
+  {
+    "id": "q-1031",
+    "kind": "post",
+    "subreddit": "r/tabletopdesign",
+    "author": "coupon_runner",
+    "title": "Huge discount on my dice trays, subscribe before midnight",
+    "body": "Sale link, affiliate coupon, and a new promo every day this week. Subscribe for more discount posts.",
+    "reports": ["self promotion", "spam", "affiliate"],
+    "ageMinutes": 42,
+    "authorRecentRemovals": 4,
+    "threadVelocity": 8,
+    "permalink": "https://www.reddit.com/r/tabletopdesign/comments/example/q1031"
+  },
+  {
+    "id": "q-1034",
+    "kind": "post",
+    "subreddit": "r/indiegames",
+    "author": "level_finale",
+    "title": "Ending scene screenshots without a spoiler label",
+    "body": "Screenshots from the final mission and boss reveal, no spoiler tag because everyone should have played it by now.",
+    "reports": ["spoiler", "unmarked sensitive content"],
+    "ageMinutes": 7,
+    "authorRecentRemovals": 0,
+    "threadVelocity": 66,
+    "permalink": "https://www.reddit.com/r/indiegames/comments/example/q1034"
+  },
+  {
+    "id": "q-1036",
+    "kind": "comment",
+    "subreddit": "r/localhistory",
+    "author": "archive_throwaway",
+    "title": "Comment in genealogy request",
+    "body": "Their real name and address are in this old record. Email me and I can send you the phone number too.",
+    "reports": ["personal information", "dox"],
+    "ageMinutes": 13,
+    "authorRecentRemovals": 1,
+    "threadVelocity": 19,
+    "permalink": "https://www.reddit.com/r/localhistory/comments/example/comment/q1036"
+  }
+]

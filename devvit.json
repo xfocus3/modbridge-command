@@ -1,0 +1,72 @@
+{
+  "$schema": "https://developers.reddit.com/schema/config-file.v1.json",
+  "name": "modbridge",
+  "post": {
+    "dir": "public",
+    "entrypoints": {
+      "default": {
+        "entry": "index.html",
+        "height": "tall"
+      }
+    }
+  },
+  "server": {
+    "entry": "src/server/index.js"
+  },
+  "permissions": {
+    "http": {
+      "enable": false,
+      "domains": []
+    },
+    "media": false,
+    "payments": false,
+    "realtime": false,
+    "redis": true,
+    "reddit": {
+      "enable": true,
+      "scope": "moderator",
+      "asUser": [
+        "READ_POSTS",
+        "READ_COMMENTS",
+        "MOD_POSTS",
+        "MOD_COMMENTS"
+      ]
+    }
+  },
+  "menu": {
+    "items": [
+      {
+        "label": "Open ModBridge Command",
+        "description": "Review a rule-evidence briefing before acting on reported content.",
+        "forUserType": "moderator",
+        "location": [
+          "post",
+          "comment",
+          "subreddit"
+        ],
+        "endpoint": "/internal/menu/open-command",
+        "postFilter": "none"
+      }
+    ]
+  },
+  "triggers": {
+    "onPostReport": "/internal/triggers/post-report",
+    "onCommentReport": "/internal/triggers/comment-report",
+    "onModAction": "/internal/triggers/mod-action"
+  },
+  "scheduler": {
+    "tasks": {
+      "queue-refresh": {
+        "endpoint": "/internal/cron/queue-refresh",
+        "cron": "*/15 * * * *",
+        "data": {
+          "reason": "refresh-report-clusters"
+        }
+      }
+    }
+  },
+  "scripts": {
+    "dev": "node tests/run_checks.js",
+    "build": "node tests/run_checks.js"
+  }
+}

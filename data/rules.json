@@ -1,0 +1,37 @@
+[
+  {
+    "id": "r1",
+    "title": "Civility and good faith",
+    "keywords": ["idiot", "trash", "harass", "bad faith", "brigade"],
+    "removalReason": "Please keep discussion civil and address ideas rather than users.",
+    "severity": 4
+  },
+  {
+    "id": "r2",
+    "title": "No spam or repeated self-promotion",
+    "keywords": ["discount", "promo", "affiliate", "subscribe", "sale"],
+    "removalReason": "Promotional or repetitive content should use the approved megathread.",
+    "severity": 3
+  },
+  {
+    "id": "r3",
+    "title": "Stay on topic",
+    "keywords": ["unrelated", "politics", "off topic", "derail", "wrong sub"],
+    "removalReason": "This content is outside the community topic and has been removed.",
+    "severity": 2
+  },
+  {
+    "id": "r4",
+    "title": "Sensitive content must be labeled",
+    "keywords": ["spoiler", "graphic", "nsfw", "trigger", "unmarked"],
+    "removalReason": "Please label sensitive, spoiler, or mature content before reposting.",
+    "severity": 3
+  },
+  {
+    "id": "r5",
+    "title": "No personal information",
+    "keywords": ["address", "phone", "email", "dox", "real name"],
+    "removalReason": "Personal information is not allowed. Remove identifying details before reposting.",
+    "severity": 5
+  }
+]
